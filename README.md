@@ -6,11 +6,11 @@ Merci de tester cette première version !
 
 ## Installer l'appli
 
-1. Sur ton téléphone Android, touche ce lien : **[télécharger mwouf-beta.apk](https://github.com/superfastjellybear/Mwouf-Beta-Public/raw/main/apk/mwouf-beta.apk)** (version bêta 1, 24 Mo).
+1. Sur ton téléphone Android, touche ce lien : **[télécharger mwouf-beta.apk](https://github.com/superfastjellybear/Mwouf-Beta-Public/raw/main/apk/mwouf-beta.apk)** (version bêta 2, 24 Mo).
 2. Ouvre le fichier téléchargé. Android demande d'autoriser l'installation depuis ton navigateur : accepte, puis touche **Installer**.
 3. Au premier lancement, autorise la **localisation** (choisis « Toujours » si on te le propose) et les **notifications**. Ce sont elles qui permettent d'enregistrer la balade écran éteint, téléphone dans la poche.
 
-Pour une nouvelle version, retouche le même lien : elle s'installe par-dessus l'ancienne sans effacer tes sorties.
+Pour une nouvelle version, retouche le même lien : elle s'installe par-dessus l'ancienne sans effacer tes sorties. Seule exception : si tu avais installé la bêta 1, désinstalle-la d'abord, une seule fois.
 
 Pas d'iPhone pour l'instant, désolé.
 
