@@ -30,6 +30,10 @@ Fais au moins une vraie sortie avec ton chien, puis dis-nous :
 
 Précise aussi la marque et le modèle de ton téléphone : sur certains (Xiaomi, Huawei, parfois Samsung), l'économiseur de batterie coupe les applis en arrière-plan.
 
+## Tes données
+
+Dans cette version, tout reste sur ton téléphone. Le détail est dans la **[politique de confidentialité](PRIVACY.md)**, que l'appli te demande d'accepter à l'inscription (réservée aux 15 ans et plus).
+
 ## Remonter un problème
 
 Le plus simple : envoie un message à Tom avec une capture d'écran. Si tu as un compte GitHub, tu peux aussi ouvrir une **[Issue](../../issues/new)** sur ce dépôt.
