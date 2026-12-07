@@ -17,7 +17,7 @@ Pas d'iPhone pour l'instant, désolé.
 
 ## Ce qu'il faut savoir sur cette bêta
 
-Tes sorties sont envoyées sur un serveur hébergé en Europe. Chaque sortie a sa visibilité (Moi seul, Mes abonnés, Public) : choisis-la au moment de publier. Pour trouver les chiens de tes amis, va dans Explorer et abonne-toi. Tu peux signaler un contenu ou bloquer un compte avec le menu ⋮. L'Atelier (tirages photo, livre, affiches) est annoncé pour plus tard.
+Tes sorties sont envoyées sur un serveur hébergé en Europe. Chaque sortie a sa visibilité (Moi seul, Mes abonnés, Public) : choisis-la au moment de publier. Pour trouver les chiens de tes amis, tape le nom du chien ou le prénom de son humain dans Explorer, puis touche Suivre. Tu peux signaler un contenu ou bloquer un compte avec le menu ⋮. L'Atelier (tirages photo, livre, affiches) est annoncé pour plus tard.
 
 ## Ce qu'on aimerait que tu testes
 
