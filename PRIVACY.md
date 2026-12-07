@@ -1,4 +1,4 @@
-# Mwouf · politique de confidentialité (version de test)
+# Mwouf · politique de confidentialité (bêta communautaire)
 
 Mise à jour le 7 décembre 2026. C'est le même texte que dans l'appli (Compte > Confidentialité).
 
@@ -8,37 +8,36 @@ Mwouf est une appli en test, éditée par Thomas Gres. Pour toute question sur t
 
 ## Ce que Mwouf garde
 
-La fiche de ton chien (nom, photo, race, âge, caractère), ton prénom si tu le donnes, tes sorties (trace GPS, durée, distance, photos, récit), tes points terrain, tes photos de galerie, tes Mwoufs et commentaires, et la position de ta zone privée.
+Ton e-mail et ton mot de passe (chiffré) pour ton compte, ton prénom si tu le donnes, la fiche de ton chien (nom, photo, race, âge, caractère), tes sorties (trace GPS, durée, distance, photos, récit), tes points terrain, tes photos de galerie, tes abonnements, tes Mwoufs, commentaires et signalements. La position de ta zone privée reste sur ton téléphone.
 
 ## Où sont tes données
 
-Dans cette version de test, tout reste sur ton téléphone. Rien n'est envoyé sur un serveur Mwouf, et personne d'autre que toi ne voit tes sorties. Si tu désinstalles l'appli, tout est effacé.
+Sur un serveur Supabase hébergé dans l'Union européenne, qui agit comme sous-traitant de Mwouf. Une copie est aussi gardée sur ton téléphone pour fonctionner sans réseau.
 
-## Ce qui sort quand même du téléphone
+## Qui voit quoi
 
-Pour afficher les cartes, ton téléphone télécharge les fonds de carte d'OpenStreetMap et d'OpenTopoMap : ces services voient ton adresse IP et la zone affichée. Pour donner un nom de commune à une sortie, Mwouf envoie à OpenStreetMap (service Nominatim) une seule position, prise au milieu de la trace, donc hors de ta zone privée. Quand tu partages une trace GPX, c'est toi qui choisis l'appli qui la reçoit.
+Chaque sortie a sa visibilité : Moi seul, Mes abonnés ou Public. Les sorties publiques et les fiches de chiens sont visibles par les autres membres de la bêta. Les photos publiées sont accessibles à toute personne qui en possède le lien. Ton e-mail n'est jamais montré aux autres.
+
+## Ce qui sort aussi du téléphone
+
+Pour afficher les cartes, ton téléphone télécharge les fonds d'OpenStreetMap et d'OpenTopoMap : ces services voient ton adresse IP et la zone affichée. Pour nommer la commune d'une sortie, Mwouf envoie à OpenStreetMap (Nominatim) une seule position, prise au milieu de la trace. Quand tu partages une trace GPX, c'est toi qui choisis l'appli qui la reçoit.
 
 ## Pourquoi
 
-Uniquement pour faire fonctionner l'appli : enregistrer et afficher tes sorties. Pas de publicité, pas de revente, pas de mesure d'audience, pas de traçage.
+Uniquement pour faire fonctionner l'appli et sa communauté, sur la base de ton accord. Pas de publicité, pas de revente, pas de mesure d'audience, pas de traçage.
 
 ## Ta maison reste secrète
 
-Tout ce qui se trouve dans le rayon de ta zone privée est retiré de la trace et des points avant l'enregistrement de la sortie.
+Tout ce qui se trouve dans le rayon de ta zone privée est retiré de la trace et des points avant l'envoi de la sortie.
 
 ## Combien de temps
 
-Tant que tu ne les supprimes pas. Tu peux effacer une sortie, une photo, ou tout ton compte depuis l'appli.
+Tant que tu ne les supprimes pas, et au plus jusqu'à la fin de la bêta, sauf si tu choisis de garder ton compte dans la version suivante. Supprimer ton compte efface ton profil, tes chiens, tes sorties, tes photos et tes interactions.
 
 ## Tes droits
 
-Tu peux consulter, copier (Compte > Exporter mes données), corriger et effacer tes données (Compte > Supprimer mon compte) à tout moment. Tu peux aussi écrire à l'adresse ci-dessus, ou saisir la CNIL (cnil.fr).
+Tu peux consulter, copier (Compte > Exporter mes données), corriger et effacer tes données (Compte > Supprimer mon compte) à tout moment, et retirer ton accord en supprimant ton compte. Tu peux aussi écrire à l'adresse ci-dessus, ou saisir la CNIL (cnil.fr).
 
 ## Âge minimum
 
 Mwouf est réservé aux personnes de 15 ans et plus.
-
-## Quand le partage arrivera
-
-La prochaine version permettra de partager ses sorties avec la communauté, via un serveur hébergé dans l'Union européenne. Cette politique sera alors mise à jour, et ton accord te sera demandé de nouveau avant tout envoi.
-
