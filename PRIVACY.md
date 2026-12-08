@@ -1,6 +1,6 @@
 # Mwouf · politique de confidentialité (bêta communautaire)
 
-Mise à jour le 7 décembre 2026. C'est le même texte que dans l'appli (Compte > Confidentialité).
+Mise à jour le 8 décembre 2026. C'est le même texte que dans l'appli (Compte > Confidentialité).
 
 ## Qui est responsable
 
@@ -8,7 +8,7 @@ Mwouf est une appli en test, éditée par Thomas Gres. Pour toute question sur t
 
 ## Ce que Mwouf garde
 
-Ton e-mail et ton mot de passe (chiffré) pour ton compte, ton prénom si tu le donnes, la fiche de ton chien (nom, photo, race, âge, caractère), tes sorties (trace GPS, durée, distance, photos, récit), tes points terrain, tes photos de galerie, tes abonnements, tes Mwoufs, commentaires et signalements. La position de ta zone privée reste sur ton téléphone.
+Ton e-mail et ton mot de passe (chiffré) pour ton compte, ton prénom et ta photo si tu les donnes, la fiche de ton chien (nom, photo, race, âge, caractère), tes sorties (trace GPS, durée, distance, photos, récit), tes points terrain, tes photos de galerie, tes abonnements, tes Mwoufs, commentaires et signalements. La position de ta zone privée reste sur ton téléphone.
 
 ## Où sont tes données
 
@@ -17,6 +17,14 @@ Sur un serveur Supabase hébergé dans l'Union européenne, qui agit comme sous-
 ## Qui voit quoi
 
 Chaque sortie a sa visibilité : Moi seul, Mes abonnés ou Public. Les sorties publiques et les fiches de chiens sont visibles par les autres membres de la bêta. Les photos publiées sont accessibles à toute personne qui en possède le lien. Ton e-mail n'est jamais montré aux autres.
+
+## Copains et balades proposées
+
+Tes copains sont les comptes qui suivent ton chien et que tu suis en retour. Quand tu identifies un copain sur une sortie ou une photo, son humain peut la voir, même si elle est privée. Une balade proposée (lieu, heure, message) n'est visible que par les copains invités, et elle est effacée le lendemain.
+
+## Chien perdu
+
+Si tu lances une alerte, la photo et le nom de ton chien, le dernier endroit où tu l'as vu et, si tu le donnes, ton numéro de téléphone sont visibles par les membres de Mwouf pendant l'alerte. Les membres qui l'aperçoivent peuvent ajouter leur position. Tout est effacé quand tu indiques qu'il est retrouvé, et au plus tard 30 jours après.
 
 ## Ce qui sort aussi du téléphone
 
@@ -28,7 +36,7 @@ Uniquement pour faire fonctionner l'appli et sa communauté, sur la base de ton 
 
 ## Ta maison reste secrète
 
-Tout ce qui se trouve dans le rayon de ta zone privée est retiré de la trace et des points avant l'envoi de la sortie.
+Quand une sortie part de chez toi ou y revient, le début et la fin de la trace situés dans ta zone privée sont retirés avant l'envoi, ainsi que les points terrain qui s'y trouvent. Une balade qui part d'ailleurs et passe seulement près de chez toi n'est pas coupée.
 
 ## Combien de temps
 
