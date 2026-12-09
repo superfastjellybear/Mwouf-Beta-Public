@@ -1,6 +1,6 @@
 # Mwouf · politique de confidentialité (bêta communautaire)
 
-Mise à jour le 8 décembre 2026. C'est le même texte que dans l'appli (Compte > Confidentialité).
+Mise à jour le 9 décembre 2026. C'est le même texte que dans l'appli (Compte > Confidentialité).
 
 ## Qui est responsable
 
@@ -21,6 +21,10 @@ Chaque sortie a sa visibilité : Moi seul, Mes abonnés ou Public. Les sorties p
 ## Copains et balades proposées
 
 Tes copains sont les comptes qui suivent ton chien et que tu suis en retour. Quand tu identifies un copain sur une sortie ou une photo, son humain peut la voir, même si elle est privée. Une balade proposée (lieu, heure, message) n'est visible que par les copains invités, et elle est effacée le lendemain.
+
+## Messagerie
+
+Tes messages, photos et propositions de balade envoyés dans le chat sont stockés sur le serveur et visibles par les membres de la conversation. Ils ne sont pas chiffrés de bout en bout. Tu peux supprimer tes messages ; dans un groupe, l'administrateur et les co-admins peuvent aussi supprimer un message ou retirer un membre. Par défaut, seuls tes copains peuvent t'écrire ; tu peux ouvrir tes messages à tous dans Compte. Les messages signalés peuvent être lus par l'équipe de Mwouf pour modération.
 
 ## Chien perdu
 
