@@ -8,7 +8,7 @@ Mwouf est une appli en test, éditée par Thomas Gres. Pour toute question sur t
 
 ## Ce que Mwouf garde
 
-Ton e-mail et ton mot de passe (chiffré) pour ton compte, ton prénom et ta photo si tu les donnes, la fiche de ton chien (nom, photo, race, âge, caractère), tes sorties (trace GPS, durée, distance, photos, récit), tes points terrain, tes photos de galerie, tes abonnements, tes Mwoufs, commentaires et signalements. La position de ta zone privée reste sur ton téléphone.
+Ton e-mail et ton mot de passe (chiffré) pour ton compte, ou ton e-mail et ton nom Google si tu te connectes avec Google, ton prénom et ta photo si tu les donnes, la fiche de ton chien (nom, photo, race, âge, caractère), tes sorties (trace GPS, durée, distance, photos, récit), tes points terrain, tes photos de galerie, tes abonnements, tes Mwoufs, commentaires et signalements. La position exacte de ta zone privée reste sur ton téléphone.
 
 ## Où sont tes données
 
@@ -25,6 +25,10 @@ Tes copains sont les comptes qui suivent ton chien et que tu suis en retour. Qua
 ## Messagerie
 
 Tes messages, photos et propositions de balade envoyés dans le chat sont stockés sur le serveur et visibles par les membres de la conversation. Ils ne sont pas chiffrés de bout en bout. Tu peux supprimer tes messages ; dans un groupe, l'administrateur et les co-admins peuvent aussi supprimer un message ou retirer un membre. Par défaut, seuls tes copains peuvent t'écrire ; tu peux ouvrir tes messages à tous dans Compte. Les messages signalés peuvent être lus par l'équipe de Mwouf pour modération.
+
+## Notifications
+
+Si tu les acceptes, Mwouf enregistre un identifiant de ton téléphone fourni par Google (Firebase Cloud Messaging) pour te prévenir d'un message, d'un commentaire, d'un nouvel abonné ou d'un chien perdu près de chez toi. Pour ces alertes, Mwouf garde une position arrondie à environ 5 km, jamais ton adresse. Le titre et le début du message passent par les serveurs de Google pour arriver sur ton téléphone. Tu peux couper les notifications dans les réglages Android ; te déconnecter efface l'identifiant.
 
 ## Chien perdu
 
