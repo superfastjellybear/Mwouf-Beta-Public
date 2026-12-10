@@ -8,7 +8,7 @@ Mwouf est une appli en test, éditée par Thomas Gres. Pour toute question sur t
 
 ## Ce que Mwouf garde
 
-Ton e-mail et ton mot de passe (chiffré) pour ton compte, ou ton e-mail et ton nom Google si tu te connectes avec Google, ton prénom et ta photo si tu les donnes, la fiche de ton chien (nom, photo, race, âge, caractère), tes sorties (trace GPS, durée, distance, photos, récit), tes points terrain, tes photos de galerie, tes abonnements, tes Mwoufs, commentaires et signalements. La position exacte de ta zone privée reste sur ton téléphone.
+Ton e-mail et ton mot de passe (chiffré) pour ton compte, ou ton e-mail et ton nom Google si tu te connectes avec Google, ton prénom et ta photo si tu les donnes, la fiche de ton chien (nom, photo, race, âge, caractère), tes balades (trace GPS, durée, distance, photos, récit), tes repères, tes photos de galerie, tes abonnements, tes Mwoufs, commentaires et signalements. La position exacte de ta zone privée reste sur ton téléphone.
 
 ## Où sont tes données
 
@@ -16,11 +16,11 @@ Sur un serveur Supabase hébergé dans l'Union européenne, qui agit comme sous-
 
 ## Qui voit quoi
 
-Chaque sortie a sa visibilité : Moi seul, Mes abonnés ou Public. Les sorties publiques et les fiches de chiens sont visibles par les autres membres de la bêta. Les photos publiées sont accessibles à toute personne qui en possède le lien. Ton e-mail n'est jamais montré aux autres.
+Chaque balade a sa visibilité : Moi seul, Mes abonnés ou Public. Les balades publiques et les fiches de chiens sont visibles par les autres membres de la bêta. Les photos publiées sont accessibles à toute personne qui en possède le lien. Ton e-mail n'est jamais montré aux autres.
 
 ## Copains et balades proposées
 
-Tes copains sont les comptes qui suivent ton chien et que tu suis en retour. Quand tu identifies un copain sur une sortie ou une photo, son humain peut la voir, même si elle est privée. Une balade proposée (lieu, heure, message) n'est visible que par les copains invités, et elle est effacée le lendemain.
+Tes copains sont les comptes qui suivent ton chien et que tu suis en retour. Quand tu identifies un copain sur une balade ou une photo, son humain peut la voir, même si elle est privée. Une balade proposée (lieu, heure, message) n'est visible que par les copains invités, et elle est effacée le lendemain.
 
 ## Messagerie
 
@@ -36,7 +36,7 @@ Si tu lances une alerte, la photo et le nom de ton chien, le dernier endroit où
 
 ## Ce qui sort aussi du téléphone
 
-Pour afficher les cartes, ton téléphone télécharge les fonds d'OpenStreetMap et d'OpenTopoMap : ces services voient ton adresse IP et la zone affichée. Pour nommer la commune d'une sortie, Mwouf envoie à OpenStreetMap (Nominatim) une seule position, prise au milieu de la trace. Quand tu partages une trace GPX, c'est toi qui choisis l'appli qui la reçoit.
+Pour afficher les cartes, ton téléphone télécharge les fonds d'OpenStreetMap et d'OpenTopoMap : ces services voient ton adresse IP et la zone affichée. Pour nommer la commune d'une balade, Mwouf envoie à OpenStreetMap (Nominatim) une seule position, prise au milieu de la trace. Quand tu partages une trace GPX, c'est toi qui choisis l'appli qui la reçoit.
 
 ## Pourquoi
 
@@ -44,11 +44,11 @@ Uniquement pour faire fonctionner l'appli et sa communauté, sur la base de ton 
 
 ## Ta maison reste secrète
 
-Quand une sortie part de chez toi ou y revient, le début et la fin de la trace situés dans ta zone privée sont retirés avant l'envoi, ainsi que les points terrain qui s'y trouvent. Une balade qui part d'ailleurs et passe seulement près de chez toi n'est pas coupée.
+Quand une balade part de chez toi ou y revient, le début et la fin de la trace situés dans ta zone privée sont retirés avant l'envoi, ainsi que les repères qui s'y trouvent. Une balade qui part d'ailleurs et passe seulement près de chez toi n'est pas coupée.
 
 ## Combien de temps
 
-Tant que tu ne les supprimes pas, et au plus jusqu'à la fin de la bêta, sauf si tu choisis de garder ton compte dans la version suivante. Supprimer ton compte efface ton profil, tes chiens, tes sorties, tes photos et tes interactions.
+Tant que tu ne les supprimes pas, et au plus jusqu'à la fin de la bêta, sauf si tu choisis de garder ton compte dans la version suivante. Supprimer ton compte efface ton profil, tes chiens, tes balades, tes photos et tes interactions.
 
 ## Tes droits
 
