@@ -4,7 +4,7 @@ Mise à jour le 9 décembre 2026. C'est le même texte que dans l'appli (Compte 
 
 ## Qui est responsable
 
-Mwouf est une appli en test, éditée par Thomas Gres. Pour toute question sur tes données ou pour exercer tes droits : superfastjellybear@gmail.com.
+Mwouf est une appli en test, éditée par Thomas Gres. Pour toute question sur tes données ou pour exercer tes droits : contact.mwouf@gmail.com.
 
 ## Ce que Mwouf garde
 

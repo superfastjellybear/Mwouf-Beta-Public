@@ -28,4 +28,4 @@ Tu restes propriétaire de tes photos et de tes textes. Tu autorises seulement M
 
 ## Âge et contact
 
-Mwouf est réservé aux personnes de 15 ans et plus. Une question, un contenu à signaler hors de l'appli : superfastjellybear@gmail.com.
+Mwouf est réservé aux personnes de 15 ans et plus. Une question, un contenu à signaler hors de l'appli : contact.mwouf@gmail.com.
