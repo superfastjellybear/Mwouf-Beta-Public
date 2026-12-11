@@ -26,6 +26,10 @@ Tes copains sont les comptes qui suivent ton chien et que tu suis en retour. Qua
 
 Tes messages, photos et propositions de balade envoyés dans le chat sont stockés sur le serveur et visibles par les membres de la conversation. Ils ne sont pas chiffrés de bout en bout. Tu peux supprimer tes messages ; dans un groupe, l'administrateur et les co-admins peuvent aussi supprimer un message ou retirer un membre. Par défaut, seuls tes copains peuvent t'écrire ; tu peux ouvrir tes messages à tous dans Compte. Les messages signalés peuvent être lus par l'équipe de Mwouf pour modération.
 
+## Balade en cours et erreurs
+
+Pendant l'enregistrement, la balade est gardée sur ton téléphone toutes les 10 secondes, pour la retrouver si l'appli se ferme. Si l'appli rencontre une erreur, un rapport technique (message d'erreur, version d'Android, sans position ni photo) est envoyé au serveur pour qu'on puisse la corriger.
+
 ## Notifications
 
 Si tu les acceptes, Mwouf enregistre un identifiant de ton téléphone fourni par Google (Firebase Cloud Messaging) pour te prévenir d'un message, d'un commentaire, d'un nouvel abonné ou d'un chien perdu près de chez toi. Pour ces alertes, Mwouf garde une position arrondie à environ 5 km, jamais ton adresse. Le titre et le début du message passent par les serveurs de Google pour arriver sur ton téléphone. Tu peux couper les notifications dans les réglages Android ; te déconnecter efface l'identifiant.
