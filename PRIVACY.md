@@ -8,7 +8,7 @@ Mwouf est une appli en test, éditée par Thomas Gres. Pour toute question sur t
 
 ## Ce que Mwouf garde
 
-Ton e-mail et ton mot de passe (chiffré) pour ton compte, ou ton e-mail et ton nom Google si tu te connectes avec Google, ton prénom et ta photo si tu les donnes, la fiche de ton chien (nom, photo, race, âge, caractère), tes balades (trace GPS, durée, distance, photos, récit), tes repères, tes photos de galerie, tes abonnements, tes Mwoufs, commentaires et signalements. La position exacte de ta zone privée reste sur ton téléphone.
+Ton e-mail et ton mot de passe (chiffré) pour ton compte, ou ton e-mail et ton nom Google si tu te connectes avec Google, ton prénom et ta photo si tu les donnes, la fiche de ton chien (nom, photo, race, âge, caractère), tes balades (trace GPS, durée, distance, photos, récit), tes repères, tes photos de galerie, tes amis et demandes d'ami, tes Mwoufs, commentaires et signalements. La position exacte de ta zone privée reste sur ton téléphone.
 
 ## Où sont tes données
 
@@ -16,11 +16,11 @@ Sur un serveur Supabase hébergé dans l'Union européenne, qui agit comme sous-
 
 ## Qui voit quoi
 
-Chaque balade a sa visibilité : Moi seul, Mes abonnés ou Public. Les balades publiques et les fiches de chiens sont visibles par les autres membres de la bêta. Les photos publiées sont accessibles à toute personne qui en possède le lien. Ton e-mail n'est jamais montré aux autres.
+Chaque balade a sa visibilité : Moi seul, Amis ou Tout le monde. Les balades « Tout le monde » et les fiches de chiens sont visibles par les membres inscrits sur Mwouf. Les photos publiées sont accessibles à toute personne qui en possède le lien. Ton e-mail n'est jamais montré aux autres.
 
-## Copains et balades proposées
+## Amis et balades proposées
 
-Tes copains sont les comptes qui suivent ton chien et que tu suis en retour. Quand tu identifies un copain sur une balade ou une photo, son humain peut la voir, même si elle est privée. Une balade proposée (lieu, heure, message) n'est visible que par les copains invités, et elle est effacée le lendemain.
+Tes amis sont les comptes dont tu as accepté la demande d'ami, ou qui ont accepté la tienne. Quand tu identifies un ami sur une balade ou une photo, son humain peut la voir, même si elle est privée. Une balade proposée (lieu, heure, message) n'est visible que par les copains invités, et elle est effacée le lendemain.
 
 ## Messagerie
 
@@ -32,7 +32,7 @@ Pendant l'enregistrement, la balade est gardée sur ton téléphone toutes les 1
 
 ## Notifications
 
-Si tu les acceptes, Mwouf enregistre un identifiant de ton téléphone fourni par Google (Firebase Cloud Messaging) pour te prévenir d'un message, d'un commentaire, d'un nouvel abonné ou d'un chien perdu près de chez toi. Pour ces alertes, Mwouf garde une position arrondie à environ 5 km, jamais ton adresse. Le titre et le début du message passent par les serveurs de Google pour arriver sur ton téléphone. Tu peux couper les notifications dans les réglages Android ; te déconnecter efface l'identifiant.
+Si tu les acceptes, Mwouf enregistre un identifiant de ton téléphone fourni par Google (Firebase Cloud Messaging) pour te prévenir d'un message, d'un commentaire, d'une demande d'ami ou d'un chien perdu près de chez toi. Pour ces alertes, Mwouf garde une position arrondie à environ 5 km, jamais ton adresse. Le titre et le début du message passent par les serveurs de Google pour arriver sur ton téléphone. Tu peux couper les notifications dans les réglages Android ; te déconnecter efface l'identifiant.
 
 ## Chien perdu
 
