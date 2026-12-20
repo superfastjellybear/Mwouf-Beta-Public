@@ -1,6 +1,6 @@
 # Mwouf · politique de confidentialité (bêta communautaire)
 
-Mise à jour le 9 décembre 2026. C'est le même texte que dans l'appli (Compte > Confidentialité).
+Mise à jour le 20 décembre 2026. C'est le même texte que dans l'appli (Compte > Confidentialité).
 
 ## Qui est responsable
 
@@ -16,7 +16,7 @@ Sur un serveur Supabase hébergé dans l'Union européenne, qui agit comme sous-
 
 ## Qui voit quoi
 
-Chaque balade a sa visibilité : Moi seul, Amis ou Tout le monde. Les balades « Tout le monde » et les fiches de chiens sont visibles par les membres inscrits sur Mwouf. Les photos publiées sont accessibles à toute personne qui en possède le lien. Ton e-mail n'est jamais montré aux autres.
+Chaque balade a sa visibilité. « Moi seul » : personne d'autre ne la voit. « Amis » : tes amis la voient en entier ; les autres membres voient seulement son tracé sur la carte (distance, durée, type de balade), sans le nom de ton chien, sans photo, sans récit et sans lien vers ton profil. « Tout le monde » : la balade complète est visible par les membres inscrits sur Mwouf. Les fiches de chiens sont visibles par les membres inscrits. Les photos publiées sont accessibles à toute personne qui en possède le lien. Ton e-mail n'est jamais montré aux autres.
 
 ## Amis et balades proposées
 
