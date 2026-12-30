@@ -1,6 +1,6 @@
 # Mwouf · politique de confidentialité (bêta communautaire)
 
-Mise à jour le 20 décembre 2026. C'est le même texte que dans l'appli (Compte > Confidentialité).
+Mise à jour le 30 décembre 2026. C'est le même texte que dans l'appli (Compte > Confidentialité).
 
 ## Qui est responsable
 
@@ -60,4 +60,4 @@ Tu peux consulter, copier (Compte > Exporter mes données), corriger et effacer 
 
 ## Âge minimum
 
-Mwouf est réservé aux personnes de 15 ans et plus.
+Mwouf est réservé aux personnes de 16 ans et plus.

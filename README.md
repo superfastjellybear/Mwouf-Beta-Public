@@ -34,7 +34,7 @@ Précise aussi la marque et le modèle de ton téléphone : sur certains (Xiaomi
 
 ## Tes données
 
-Elles sont stockées chez Supabase, dans l'Union européenne, et tu peux les exporter ou supprimer ton compte à tout moment depuis l'appli. Le détail est dans la **[politique de confidentialité](PRIVACY.md)**, que l'appli te demande d'accepter à l'inscription (réservée aux 15 ans et plus).
+Elles sont stockées chez Supabase, dans l'Union européenne, et tu peux les exporter ou supprimer ton compte à tout moment depuis l'appli. Le détail est dans la **[politique de confidentialité](PRIVACY.md)**, que l'appli te demande d'accepter à l'inscription (réservée aux 16 ans et plus).
 
 ## Remonter un problème
 

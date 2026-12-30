@@ -1,6 +1,6 @@
 # Mwouf · règles de la communauté
 
-Version du 10 décembre 2026.
+Version du 30 décembre 2026.
 
 ## Mwouf, c'est pour les chiens
 
@@ -28,4 +28,4 @@ Tu restes propriétaire de tes photos et de tes textes. Tu autorises seulement M
 
 ## Âge et contact
 
-Mwouf est réservé aux personnes de 15 ans et plus. Une question, un contenu à signaler hors de l'appli : contact.mwouf@gmail.com.
+Mwouf est réservé aux personnes de 16 ans et plus. Une question, un contenu à signaler hors de l'appli : contact.mwouf@gmail.com.

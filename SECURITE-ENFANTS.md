@@ -4,7 +4,7 @@ Mwouf interdit strictement tout contenu ou comportement d'exploitation ou d'abus
 
 ## Âge
 
-Mwouf est réservé aux personnes de 15 ans ou plus, qui l'acceptent à l'inscription.
+Mwouf est réservé aux personnes de 16 ans ou plus, qui l'acceptent à l'inscription.
 
 ## Signaler
 
