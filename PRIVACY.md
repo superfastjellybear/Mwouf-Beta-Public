@@ -16,7 +16,7 @@ Sur un serveur Supabase hébergé dans l'Union européenne, qui agit comme sous-
 
 ## Qui voit quoi
 
-Chaque balade a sa visibilité. « Moi seul » : personne d'autre ne la voit. « Amis » : tes amis la voient en entier ; les autres membres voient seulement son tracé sur la carte (distance, durée, type de balade), sans le nom de ton chien, sans photo, sans récit et sans lien vers ton profil. « Tout le monde » : la balade complète est visible par les membres inscrits sur Mwouf. Les fiches de chiens sont visibles par les membres inscrits. Les photos publiées sont accessibles à toute personne qui en possède le lien. Ton e-mail n'est jamais montré aux autres.
+Chaque balade a sa visibilité. « Moi seul » : personne d'autre ne la voit. « Amis » : tes amis la voient en entier ; les autres membres voient seulement son tracé sur la carte (distance, durée, type de balade), sans le nom de ton chien, sans photo, sans récit et sans lien vers ton profil, et tu peux refuser ce partage en décochant « Partager le tracé anonyme ». « Tout le monde » : la balade complète est visible par les membres inscrits sur Mwouf. Les fiches de chiens sont visibles par les membres inscrits. Les photos publiées sont accessibles à toute personne qui en possède le lien. Ton e-mail n'est jamais montré aux autres.
 
 ## Amis et balades proposées
 
@@ -40,7 +40,7 @@ Si tu lances une alerte, la photo et le nom de ton chien, le dernier endroit où
 
 ## Ce qui sort aussi du téléphone
 
-Pour afficher les cartes, ton téléphone télécharge les fonds d'OpenStreetMap et d'OpenTopoMap : ces services voient ton adresse IP et la zone affichée. Pour nommer la commune d'une balade, Mwouf envoie à OpenStreetMap (Nominatim) une seule position, prise au milieu de la trace. Pour compléter une trace quand le GPS a décroché, ou te proposer un chemin pour rejoindre un parcours, Mwouf envoie les deux points à relier au service d'itinéraires d'OpenStreetMap (routing.openstreetmap.de), sans ton nom ni ton compte. Quand tu partages une trace GPX, c'est toi qui choisis l'appli qui la reçoit.
+Pour afficher les cartes, ton téléphone télécharge les fonds d'OpenStreetMap et d'OpenTopoMap : ces services voient ton adresse IP et la zone affichée. Pour nommer la commune d'une balade, Mwouf envoie à OpenStreetMap (Nominatim) une seule position, prise au milieu de la trace. Quand tu cherches un lieu, le nom que tu tapes lui est aussi envoyé. Quand tu colles ou partages un lien Google Maps, Waze ou autre carte, ton téléphone ouvre ce lien pour lire le point. Pour compléter une trace quand le GPS a décroché, ou te proposer un chemin pour rejoindre un parcours, Mwouf envoie les deux points à relier au service d'itinéraires d'OpenStreetMap (routing.openstreetmap.de), sans ton nom ni ton compte. Quand tu partages une trace GPX, c'est toi qui choisis l'appli qui la reçoit.
 
 ## Pourquoi
 
