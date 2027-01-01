@@ -28,7 +28,7 @@ Tes messages, photos et propositions de balade envoyés dans le chat sont stock�
 
 ## Balade en cours et erreurs
 
-Pendant l'enregistrement, la balade est gardée sur ton téléphone toutes les 10 secondes, pour la retrouver si l'appli se ferme. Si l'appli rencontre une erreur, un rapport technique (message d'erreur, version d'Android, sans position ni photo) est envoyé au serveur pour qu'on puisse la corriger.
+Pendant l'enregistrement, la balade est gardée sur ton téléphone toutes les 10 secondes, pour la retrouver si l'appli se ferme. Si l'appli rencontre une erreur, un rapport technique (message d'erreur, modèle du téléphone et version du système, sans position ni photo) est envoyé au serveur pour qu'on puisse la corriger.
 
 ## Notifications
 
